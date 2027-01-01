@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrl": "https://github.com/iluna-nh/version/releases/download/Personal-workspace-latest/latest.apk",
-  "sha256": "709e2bf24c04215404ac8437c6289b7da09d6bd66e880a80fb25a4c8b6537ed8",
+  "sha256": "41eca560dbb6fa663ff394a1027d2ab8b27050efd428464bb80d53ed75a5c772",
   "sizeBytes": 5044542,
   "notes": "",
-  "publishedAt": "2026-12-31T17:51:23Z"
+  "publishedAt": "2027-01-01T05:10:16Z"
 }
